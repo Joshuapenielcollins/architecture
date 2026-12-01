@@ -173,5 +173,6 @@ input[type="range"]::-webkit-slider-runnable-track { background: linear-gradient
 
 /* Build credit under the footer base row */
 .credit { margin: 0; padding: 0 0 26px; text-align: center; color: var(--mute); font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
-.credit b { color: var(--ink); font-weight: 500; }
+.credit a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); transition: text-decoration-color .2s; }
+.credit a:hover { text-decoration-color: currentColor; }
 @media (max-width: 640px) { .fbase { padding-bottom: 18px; } }
