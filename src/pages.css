@@ -170,3 +170,8 @@ input[type="range"]::-webkit-slider-runnable-track { background: linear-gradient
   .cc { padding: 24px 22px; }
   .faq .fa p { padding-right: 4px; }
 }
+
+/* Build credit under the footer base row */
+.credit { margin: 0; padding: 0 0 26px; text-align: center; color: var(--mute); font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.credit b { color: var(--ink); font-weight: 500; }
+@media (max-width: 640px) { .fbase { padding-bottom: 18px; } }

@@ -96,6 +96,7 @@ export default function Footer() {
             <button type="button" className="totop" onClick={toTop}>Back to top ↑</button>
           </div>
         </div>
+        <p className="credit">Built by <b>Elvtera</b></p>
       </div>
     </footer>
   );
